@@ -23,4 +23,21 @@
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
 # bookings
-
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, foreign key |
+| spotId      | integer   | not null              |
+| userId      | integer   | not null              |
+| startDate   | date      | not null              |
+| endDate     | date      | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
+# reviews
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, foreign key |
+| spotId      | integer   | not null              |
+| userId      | integer   | not null              |
+| review      | text      | not null              |
+| createdAt   | timestamp | not null              |
+| updatedAt   | timestamp | not null              |
