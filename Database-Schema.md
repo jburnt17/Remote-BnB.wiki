@@ -3,23 +3,21 @@
 # users
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
-| id            | integer   | not null, foreign key |
+| id            | integer   | not null, primary key |
 | userName      | varchar   | not null              |
 | email         | varchar   | not null, unique      |
-| hashedPassword| varchar  | not null             |
+| hashedPassword| varchar   | not null              |
 | createdAt     | timestamp | not null              |
 | updatedAt     | timestamp | not null              |
 # spots
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, foreign key |
-| userId      | integer   | not null              |
+| id          | integer   | not null, primary key |
+| userId      | integer   | not null, foreign key |
 | address     | varchar   | not null              |
 | city        | varchar   | not null              |
 | state       | varchar   | not null              |
 | country     | varchar   | not null              |
-| lat         | decimal   | none                  |
-| lng         | decimal   | none                  |
 | name        | varchar   | varchar               |
 | price       | decimal   | decimal               |
 | createdAt   | timestamp | not null              |
@@ -27,9 +25,9 @@
 # bookings
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, foreign key |
-| spotId      | integer   | not null              |
-| userId      | integer   | not null              |
+| id          | integer   | not null, primary key |
+| spotId      | integer   | not null, foreign key |
+| userId      | integer   | not null, foreign key |
 | startDate   | date      | not null              |
 | endDate     | date      | not null              |
 | createdAt   | timestamp | not null              |
@@ -37,9 +35,9 @@
 # reviews
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, foreign key |
-| spotId      | integer   | not null              |
-| userId      | integer   | not null              |
+| id          | integer   | not null, primary key |
+| spotId      | integer   | not null, foreign key |
+| userId      | integer   | not null, foreign key|
 | review      | text      | not null              |
 | rating      | integer   | not null              |
 | createdAt   | timestamp | not null              |
