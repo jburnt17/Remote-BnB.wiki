@@ -18,7 +18,7 @@
 | city        | varchar   | not null              |
 | state       | varchar   | not null              |
 | country     | varchar   | not null              |
-| name        | varchar   | varchar               |
+| name        | varchar   | not null              |
 | price       | decimal   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
