@@ -1,5 +1,5 @@
 # Schema Design
-![schema](https://raw.githubusercontent.com/jburnt17/Remote-BnB/main/frontend/public/db-schema.png)
+![schema]()
 # users
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
