@@ -6,7 +6,7 @@
 | id            | integer   | not null, foreign key |
 | userName      | varchar   | not null              |
 | email         | varchar   | not null, unique      |
-| hashedPassword | varchar   | not null              |
+| hashedPassword| varchar  | not null             |
 | createdAt     | timestamp | not null              |
 | updatedAt     | timestamp | not null              |
 # spots
@@ -41,5 +41,6 @@
 | spotId      | integer   | not null              |
 | userId      | integer   | not null              |
 | review      | text      | not null              |
+| rating      | integer   | not null              |
 | createdAt   | timestamp | not null              |
 | updatedAt   | timestamp | not null              |
